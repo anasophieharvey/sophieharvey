@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+* {
+    font-family: "DM Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFEEDA !important;
+}
+
+nav {
+    background-color: #4B2B1A;
+    width: 100%;
+    height: 9vh;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: end;
+    align-items: center;
+    position: fixed;
+    z-index: 1030;
+}
+
+nav ul {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 3%;
+    padding-top: 1%;
+}
+
+nav ul li {
+    list-style-type: none;
+    padding: 5%;
+    white-space: nowrap;
+}
+
+a:link {
+    color: #FFEEDA;
+    text-decoration: none;
+}
+
+a:visited {
+    color: #FFEEDA;
+    text-decoration: none;
+}
+
+a:hover {
+    font-weight: bold;
+    color: #FFEEDA !important;
+    text-decoration: none;
+}
+
+a:active {
+    color: #FFEEDA;
+    text-decoration: underline;
+}
+
+main {
+    padding-top: 4%;
+}
+
+.carousel {
+    position: relative;
+    z-index: 1;
+}
+
+.firma {
+    position: absolute;
+    z-index: 2;
+}
+
+.firma img {
+    width: 100%;
+}
+
+.presentacion {
+    text-align: center;
+    font-size: 1.5em;
+    padding-right: 30%;
+    padding-left: 30%;
+    padding-top: 5%;
+    padding-bottom: 4%;
+    color: #280F00;
+}
+
+.presentacion span {
+    font-weight: bold;
+    font-style: italic;
+}
+
+.foto img {
+    width: 100%;
+    padding-left: 3%;
+    padding-right: 3%;
+}
+
+.email {
+    background-color: #915226;
+    margin-top: 5%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.email h1 {
+    text-align: center;
+    color: #FFEEDA;
+    font-weight: bold;
+}
+
+.email h6 {
+    text-align: center;
+}
+
+.contacto {
+    padding-top: 5%;
+}
+
+.contacto video {
+    width: 100%;
+    display: block;
+}
+
+.contacto h1 {
+    padding-left: 3%;
+    padding-bottom: 1%;
+    font-weight: bold;
+    font-size: 3em;
+}
+
+footer {
+    background-color: #4B2B1A;
+    color: #FFEEDA;
+    display: flex;
+    flex-flow: row nowrap;
+    padding-top: 5%;
+    padding-bottom: 10%;
+}
+
+.footerleft {
+    width: 50%;
+    padding-left: 10%;
+}
+
+.footerleft h1 {
+    font-weight: bold;
+}
+
+.footerleft a {
+    padding-top: 1%;
+}
+
+.footerleft p {
+    padding-top: 2%;
+}
+
+.footerright {
+    width: 50%;
+    display: flex;
+    flex-flow: row nowrap;
+}
+
+.navigation h5 {
+    padding-bottom: 20%;
+}
+
+.socialmedia {
+    padding-left: 20%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+}
+
+.socialmedia h5 {
+    padding-bottom: 5%;
+}
+
+.rrss {
+    display: flex;
+    flex-flow: row nowrap;
+}
+
+.rrss img {
+    width: 10%;
+    object-fit: contain;
+    padding-right: 2%;
+    padding-bottom: 3%;
+}
+
+@media (max-width: 1200px) {
+    main {
+        padding-top: 5%;
+    }
+
+    .presentacion {
+        padding-right: 20%;
+        padding-left: 20%;
+    }
+}
+
+@media (max-width: 992px) {
+    nav {
+        height: 8vh;
+    }
+
+    nav ul {
+        padding-top: 2%;
+    }
+
+    main {
+        padding-top: 8%;
+    }
+
+    .presentacion {
+        font-size: 1.2em;
+    }
+
+    .contacto h1 {
+        font-size: 2em;
+    }
+
+    footer {
+        padding-bottom: 15%;
+    }
+
+    .footerright {
+        display: none;
+    }
+
+    .footerbottom {
+        display: flex;
+        flex-flow: row nowrap;
+        width: 50%;
+        padding-left: 8%;
+    }
+
+    .rrss img {
+        width: 40%;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        font-size: 0.9em;
+    }
+
+    .presentacion {
+        font-size: 1em;
+    }
+
+    footer {
+        padding-bottom: 20%;
+    }
+
+    .rrss img {
+        width: 50%;
+    }
+}
+
+@media (max-width: 576px) {
+    nav {
+        height: 7vh;
+        font-size: 0.8em;
+    }
+
+    nav ul {
+        padding-top: 3%;
+    }
+
+    main {
+        padding-top: 11%;
+    }
+
+    .presentacion {
+        padding-right: 10%;
+        padding-left: 10%;
+    }
+
+    .email h1 {
+        font-size: 1.5em;
+    }
+
+    .email h6 {
+        font-size: 0.9em;
+    }
+
+    .contacto h1 {
+        font-size: 1.5em;
+    }
+
+    footer {
+        font-size: 0.8em;
+        padding-bottom: 15%;
+    }
+
+    footer h1 {
+        font-size: 1.5em;
+    }
+}
